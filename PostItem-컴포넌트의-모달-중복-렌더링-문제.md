@@ -43,7 +43,7 @@ export default function Feed() {
     </ul>
   );
 }
-
+```
 
 ### PostItem.jsx
 ```javascript
