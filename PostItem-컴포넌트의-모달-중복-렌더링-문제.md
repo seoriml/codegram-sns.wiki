@@ -16,7 +16,7 @@
 
 ## 코드
 
-## PostFeed.jsx
+### PostFeed.jsx
 
 ```javascript
 import { useInfiniteQuery } from "@tanstack/react-query"; 
