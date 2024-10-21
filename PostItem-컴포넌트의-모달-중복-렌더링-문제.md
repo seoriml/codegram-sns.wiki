@@ -16,7 +16,36 @@
 
 ## 코드
 
-### PostItem.js
+## PostFeed.jsx
+
+```javascript
+import { useInfiniteQuery } from "@tanstack/react-query"; 
+import useAPI from "../../hooks/useAPI";
+import React, { useState } from "react";
+
+const LIMIT = 10; // 한 번에 불러올 게시물 수
+
+export default function Feed() {
+  const { get, post } = useAPI();
+  const [selectedPost, setSelectedPost] = useState(null);
+
+  return (
+    <ul>
+      {page.posts.map((post) => (
+        <li key={post.id}>
+          <PostItem
+            post={post}
+            selectedPost={selectedPost}
+            setSelectedPost={() => setSelectedPost(post.id)}
+          />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+
+### PostItem.jsx
 ```javascript
 import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
@@ -61,3 +90,6 @@ const PostItem = ({ post, selectedPost, setSelectedPost }) => {
     </div>
   );
 };
+
+
+
