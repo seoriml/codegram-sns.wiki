@@ -91,6 +91,7 @@ const PostItem = ({ post, selectedPost, setSelectedPost }) => {
   );
 };
 
+```
 
 ## 느낀점
 
